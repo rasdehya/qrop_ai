@@ -1,0 +1,561 @@
+{
+	"BUILD_DIR" : "/home/remi/projects/qrop/build/core/core_autogen",
+	"CMAKE_BINARY_DIR" : "/home/remi/projects/qrop/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/remi/projects/qrop/build/core",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/remi/projects/qrop/core",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/remi/projects/qrop/core/CMakeLists.txt",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ModuleLocation.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5GuiConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5GuiConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Quick/Qt5QuickConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Quick/Qt5QuickConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Sql/Qt5SqlConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Sql/Qt5SqlConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5PrintSupport/Qt5PrintSupportConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5PrintSupport/Qt5PrintSupportConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5PrintSupport/Qt5PrintSupport_QCupsPrinterSupportPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5LinguistTools/Qt5LinguistToolsConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5LinguistTools/Qt5LinguistToolsConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5LinguistTools/Qt5LinguistToolsMacros.cmake",
+		"/usr/share/cmake-3.31/Modules/CMakeParseArguments.cmake",
+		"/home/remi/projects/qrop/core/core_resources.qrc"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/remi/projects/qrop",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/home/remi/projects/qrop/build/core/core_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "core_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/remi/projects/qrop/core/ai/aiservice.h",
+			"MU",
+			"AQUW3KFNJO/moc_aiservice.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/ai/chatservice.h",
+			"MU",
+			"AQUW3KFNJO/moc_chatservice.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/buildinfo.h",
+			"MU",
+			"EWIEGA46WW/moc_buildinfo.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/databaseutility.h",
+			"MU",
+			"KCSVQHCULG/moc_databaseutility.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/db.h",
+			"MU",
+			"KCSVQHCULG/moc_db.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/family.h",
+			"MU",
+			"KCSVQHCULG/moc_family.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/keyword.h",
+			"MU",
+			"KCSVQHCULG/moc_keyword.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/location.h",
+			"MU",
+			"KCSVQHCULG/moc_location.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/note.h",
+			"MU",
+			"KCSVQHCULG/moc_note.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/planting.h",
+			"MU",
+			"KCSVQHCULG/moc_planting.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/seedcompany.h",
+			"MU",
+			"KCSVQHCULG/moc_seedcompany.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/task.h",
+			"MU",
+			"KCSVQHCULG/moc_task.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/tasktemplate.h",
+			"MU",
+			"KCSVQHCULG/moc_tasktemplate.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/templatetask.h",
+			"MU",
+			"KCSVQHCULG/moc_templatetask.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/dbutils/variety.h",
+			"MU",
+			"KCSVQHCULG/moc_variety.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/filesystem.h",
+			"MU",
+			"EWIEGA46WW/moc_filesystem.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/helpers.h",
+			"MU",
+			"EWIEGA46WW/moc_helpers.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/cropmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_cropmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/cropstatmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_cropstatmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/expensecategorymodel.h",
+			"MU",
+			"IVK4DJNV27/moc_expensecategorymodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/expensemodel.h",
+			"MU",
+			"IVK4DJNV27/moc_expensemodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/familymodel.h",
+			"MU",
+			"IVK4DJNV27/moc_familymodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/harvestmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_harvestmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/inputmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_inputmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/keywordmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_keywordmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/locationmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_locationmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/notemodel.h",
+			"MU",
+			"IVK4DJNV27/moc_notemodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/plantingmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_plantingmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/qquicktreemodeladaptor.h",
+			"MU",
+			"IVK4DJNV27/moc_qquicktreemodeladaptor.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/recordmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_recordmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/rolemodel.h",
+			"MU",
+			"IVK4DJNV27/moc_rolemodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/seedcompanymodel.h",
+			"MU",
+			"IVK4DJNV27/moc_seedcompanymodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/seedlistmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_seedlistmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/seedlistmonthmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_seedlistmonthmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/seedlistquartermodel.h",
+			"MU",
+			"IVK4DJNV27/moc_seedlistquartermodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/sortfilterproxymodel.h",
+			"MU",
+			"IVK4DJNV27/moc_sortfilterproxymodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/sqltablemodel.h",
+			"MU",
+			"IVK4DJNV27/moc_sqltablemodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/taskimplementmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_taskimplementmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/taskmethodmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_taskmethodmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/taskmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_taskmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/tasktemplatemodel.h",
+			"MU",
+			"IVK4DJNV27/moc_tasktemplatemodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/tasktypemodel.h",
+			"MU",
+			"IVK4DJNV27/moc_tasktypemodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/templatetaskmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_templatetaskmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/transplantlistmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_transplantlistmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/treemodel.h",
+			"MU",
+			"IVK4DJNV27/moc_treemodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/unitmodel.h",
+			"MU",
+			"IVK4DJNV27/moc_unitmodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/usermodel.h",
+			"MU",
+			"IVK4DJNV27/moc_usermodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/varietymodel.h",
+			"MU",
+			"IVK4DJNV27/moc_varietymodel.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/nametree.h",
+			"MU",
+			"EWIEGA46WW/moc_nametree.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/print.h",
+			"MU",
+			"EWIEGA46WW/moc_print.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/qrop.h",
+			"MU",
+			"EWIEGA46WW/moc_qrop.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/qropdoublevalidator.h",
+			"MU",
+			"EWIEGA46WW/moc_qropdoublevalidator.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/qropnews.h",
+			"MU",
+			"EWIEGA46WW/moc_qropnews.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/qrpdate.h",
+			"MU",
+			"EWIEGA46WW/moc_qrpdate.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/qrpimageprovider.h",
+			"MU",
+			"EWIEGA46WW/moc_qrpimageprovider.cpp",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/tableprinter.h",
+			"MU",
+			"EWIEGA46WW/moc_tableprinter.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/remi/projects/qrop/build/core/core_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/remi/projects/qrop/build/core/core_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"CORE_LIBRARY",
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
+		"QT_PRINTSUPPORT_LIB",
+		"QT_QMLMODELS_LIB",
+		"QT_QML_LIB",
+		"QT_QUICK_LIB",
+		"QT_SQL_LIB",
+		"QT_WIDGETS_LIB",
+		"core_EXPORTS"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/remi/projects/qrop/build/core",
+		"/home/remi/projects/qrop/core",
+		"/home/remi/projects/qrop/lib",
+		"/home/remi/projects/qrop/translations",
+		"/home/remi/projects/qrop/core",
+		"/home/remi/projects/qrop/core/ai",
+		"/usr/include/x86_64-linux-gnu/qt5",
+		"/usr/include/x86_64-linux-gnu/qt5/QtCore",
+		"/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQuick",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQmlModels",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQml",
+		"/usr/include/x86_64-linux-gnu/qt5/QtNetwork",
+		"/usr/include/x86_64-linux-gnu/qt5/QtGui",
+		"/usr/include/x86_64-linux-gnu/qt5/QtSql",
+		"/usr/include/x86_64-linux-gnu/qt5/QtPrintSupport",
+		"/usr/include/x86_64-linux-gnu/qt5/QtWidgets",
+		"/usr/include/c++/14",
+		"/usr/include/x86_64-linux-gnu/c++/14",
+		"/usr/include/c++/14/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/14/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-std=gnu++11",
+		"-dM",
+		"-E",
+		"-c",
+		"/usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/remi/projects/qrop/build/core/core_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 6,
+	"PARSE_CACHE_FILE" : "/home/remi/projects/qrop/build/core/CMakeFiles/core_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt5/bin/moc",
+	"QT_UIC_EXECUTABLE" : "/usr/lib/qt5/bin/uic",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 15,
+	"SETTINGS_FILE" : "/home/remi/projects/qrop/build/core/CMakeFiles/core_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[ "/home/remi/projects/qrop/core/ai/aiservice.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/ai/chatservice.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/buildinfo.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/dbutils/databaseutility.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/dbutils/db.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/family.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/keyword.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/location.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/note.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/planting.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/seedcompany.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/task.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/tasktemplate.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/templatetask.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/dbutils/variety.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/filesystem.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/helpers.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/cropmodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/cropstatmodel.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/models/expensecategorymodel.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/models/expensemodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/familymodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/harvestmodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/inputmodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/keywordmodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/locationmodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/notemodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/plantingmodel.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/models/qquicktreemodeladaptor.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/models/recordmodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/rolemodel.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/models/seedcompanymodel.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/models/seedlistmodel.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/models/seedlistmonthmodel.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/seedlistquartermodel.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/sortfilterproxymodel.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/models/sqltablemodel.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/models/taskimplementmodel.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/taskmethodmodel.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/models/taskmodel.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/models/tasktemplatemodel.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/models/tasktypemodel.cpp", "MU", null ],
+		[
+			"/home/remi/projects/qrop/core/models/templatetaskmodel.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/remi/projects/qrop/core/models/transplantlistmodel.cpp",
+			"MU",
+			null
+		],
+		[ "/home/remi/projects/qrop/core/models/treemodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/unitmodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/usermodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/models/varietymodel.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/nametree.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/print.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/qrop.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/qropdoublevalidator.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/qropnews.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/qrpdate.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/qrpimageprovider.cpp", "MU", null ],
+		[ "/home/remi/projects/qrop/core/tableprinter.cpp", "MU", null ]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

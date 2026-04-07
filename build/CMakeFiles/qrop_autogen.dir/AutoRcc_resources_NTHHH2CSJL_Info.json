@@ -1,0 +1,32 @@
+{
+	"BUILD_DIR" : "/home/remi/projects/qrop/build/qrop_autogen",
+	"CMAKE_BINARY_DIR" : "/home/remi/projects/qrop/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/remi/projects/qrop/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/remi/projects/qrop",
+	"CMAKE_SOURCE_DIR" : "/home/remi/projects/qrop",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/remi/projects/qrop/build/qrop_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/remi/projects/qrop/desktop/icon.png",
+		"/home/remi/projects/qrop/desktop/ghicon.png",
+		"/home/remi/projects/qrop/desktop/fonts/Roboto-Regular.ttf",
+		"/home/remi/projects/qrop/desktop/fonts/MaterialIcons-Regular.ttf",
+		"/home/remi/projects/qrop/desktop/fonts/FontAwesome.otf",
+		"/home/remi/projects/qrop/desktop/fonts/RobotoCondensed-Regular.ttf",
+		"/home/remi/projects/qrop/desktop/fonts/Roboto-Medium.ttf",
+		"/home/remi/projects/qrop/desktop/fonts/Roboto-Bold.ttf"
+	],
+	"LOCK_FILE" : "/home/remi/projects/qrop/build/CMakeFiles/qrop_autogen.dir/AutoRcc_resources_NTHHH2CSJL_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "resources" ],
+	"OUTPUT_CHECKSUM" : "NTHHH2CSJL",
+	"OUTPUT_NAME" : "qrc_resources.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt5/bin/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/remi/projects/qrop/build/CMakeFiles/qrop_autogen.dir/AutoRcc_resources_NTHHH2CSJL_Used.txt",
+	"SOURCE" : "/home/remi/projects/qrop/desktop/resources.qrc",
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}
